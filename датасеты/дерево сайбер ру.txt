@@ -1,0 +1,23 @@
+div class="rounded-block root_d51Rr with-hover no-padding no-margin"
+	article
+		a href="ссылка на статью" class="link_CocWY"
+			div class="container_qPDo5"
+				div class="header_Tg4Yz"
+					h3 class"title_nSS03"
+					-Название статьи
+					div class="root_pSduS hot_2i9Ux"
+						div class="count_7Zuhe"{кол-во комментов}
+					time datetime="2025-11-23T11:33:00+03:00"
+
+ВНУТРИ СТАТЬИ:
+кол-во лайков = 
+div calass= "footer_2-1Gt" 
+	div class="tools_JxOGz"
+		div class="toolsRight_Jq0ID"
+			div class="rating_vO+lV"
+				div class="ratingCount_2ijz5 isHigh_ySVsB"{кол-во рейтинг}</div>
+
+
+		
+
+	
